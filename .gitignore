@@ -1,0 +1,67 @@
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+**.DS_STORE
+
+build
+output
+
+RTE_Components.h
+*@*
+*.0???
+*.uf2
+Pre_Include_*
+Objects
+example/mdk/EventRecorderStub.scvd
+example/mdk/DebugConfig/Pico_RP2040_Core0_1.0.0.dbgconf
+Device
+*.uvguix.*
+*.scvd
+*.dbgconf

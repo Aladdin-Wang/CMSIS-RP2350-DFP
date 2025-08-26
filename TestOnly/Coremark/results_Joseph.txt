@@ -1,0 +1,40 @@
+AC6.17
+=================================================
+Starting
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 48920
+Total time (secs): 489.200000
+Iterations/Sec   : 4.088307
+Iterations       : 2000
+Compiler version : GCCClang 14.0.0
+Compiler flags   : -O3
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x4983
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 4.088307 / GCCClang 14.0.0 -O3 / Stack
+
+=================================================
+AC6.22
+=================================================
+Starting
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 49566
+Total time (secs): 495.660000
+Iterations/Sec   : 4.035024
+Iterations       : 2000
+Compiler version : GCCClang 19.0.0git
+Compiler flags   : -O3
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x4983
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 4.035024 / GCCClang 19.0.0git -O3 / Stack
